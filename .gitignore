@@ -1,0 +1,23 @@
+# Personal photo data - never commit
+photos/dupes/
+photos/organized/
+photos/staging/
+photos/logs/
+
+# Python virtual environment
+photos/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code local settings
+.claude/
+photos/.claude/
+
+# Hash index (contains paths to personal files)
+photos/organized/.index.json
+
+# OS files
+.DS_Store
+Thumbs.db
